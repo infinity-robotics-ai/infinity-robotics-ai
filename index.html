@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Infinity Robotics AI — building practical robotics systems, from prototype to deployment." />
+  <title>Infinity Robotics AI</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="wrap header">
+    <div class="brand">
+      <div class="logo" aria-label="Infinity Robotics AI logo">
+        <img src="assets/logo.png" alt="Infinity Robotics AI Logo" />
+      </div>
+      <div>
+        <h1>Infinity Robotics AI</h1>
+        <p class="tagline">Prototype → Product → Deployment</p>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a href="#vision">Vision</a>
+      <a href="#focus">Focus</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#contact">Contact</a>
+      <a class="cta" href="#contact">Collaborate</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="heroBg" aria-hidden="true"></div>
+
+      <div class="wrap heroInner">
+        <div class="heroCard glow">
+          <div class="kicker">Robotics • AI • Edge • Autonomy</div>
+          <h2>Engineering robotics that ships.</h2>
+          <p>
+            Infinity Robotics AI is building real-world robotics solutions by combining strong robotics software
+            foundations with modern AI — designed for reliability, repeatability, and practical deployment.
+          </p>
+
+          <div class="heroActions">
+            <a class="button primary" href="#focus">What we do</a>
+            <a class="button" href="#contact">Get in touch</a>
+          </div>
+
+          <div class="badges">
+            <span>ROS2</span>
+            <span>Simulation-first</span>
+            <span>Perception + Planning</span>
+            <span>Edge AI</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="vision" class="wrap section">
+      <h3>Vision</h3>
+      <p class="muted">
+        Build an enterprise that turns focused prototypes into reliable robotics products — solving real problems
+        in homes, labs, and industrial environments.
+      </p>
+
+      <div class="grid2">
+        <div class="card glow">
+          <h4>Principle 1 — Practicality</h4>
+          <p>Optimize for real constraints: latency, compute, safety, and predictable behavior.</p>
+        </div>
+        <div class="card glow">
+          <h4>Principle 2 — Build to deploy</h4>
+          <p>From day one: testability, observability, and a clear path to production.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="focus" class="wrap section">
+      <h3>Focus Areas</h3>
+
+      <div class="grid3">
+        <div class="card glow">
+          <h4>Robotics Software</h4>
+          <p>ROS2 architecture, URDF, simulation pipelines, tooling, and automation.</p>
+        </div>
+        <div class="card glow">
+          <h4>Autonomy</h4>
+          <p>Mapping/localization, motion planning, behavior orchestration, safety constraints.</p>
+        </div>
+        <div class="card glow">
+          <h4>Edge AI</h4>
+          <p>Efficient perception + decision stacks designed for low-latency inference.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="roadmap" class="wrap section">
+      <h3>Roadmap</h3>
+      <p class="muted">A clear progression from prototype validation to real deployment.</p>
+
+      <div class="timeline">
+        <div class="item">
+          <div class="dot"></div>
+          <div class="content">
+            <h4>Phase 1 — Prototype validation</h4>
+            <p>Fast iterations in simulation and controlled environments with measurable milestones.</p>
+          </div>
+        </div>
+
+        <div class="item">
+          <div class="dot"></div>
+          <div class="content">
+            <h4>Phase 2 — Pilot deployments</h4>
+            <p>Real-world trials with reliability targets, monitoring, and repeatable performance.</p>
+          </div>
+        </div>
+
+        <div class="item">
+          <div class="dot"></div>
+          <div class="content">
+            <h4>Phase 3 — Productization</h4>
+            <p>Hardening, documentation, maintainability, and scalable delivery.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="wrap section contact">
+      <h3>Contact</h3>
+      <p class="muted">
+        For collaborations, use cases, pilots, or partnerships — reach out.
+      </p>
+
+      <div class="contactCard glow">
+        <div>
+          <div class="label">Email</div>
+          <a class="big" href="mailto:infinity-robotics-ai@gmail.com">infinity-robotics-ai@gmail.com</a>
+        </div>
+        <div>
+          <div class="label">GitHub</div>
+          <a class="big" href="https://github.com/infinity-robotics-ai" target="_blank" rel="noreferrer">
+            github.com/infinity-robotics-ai
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="wrap footer">
+      <p>© <span id="year"></span> Infinity Robotics AI</p>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
